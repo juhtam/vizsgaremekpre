@@ -13,13 +13,22 @@ volte4es = False
 for szam in szamok:
     if szam == 4:
         volte4es = True
+        break
 
 if volte4es:
     print("Volt négyes.")
 else:
     print("Nem volt négyes.")
+    
 #4. Keressük meg, volt e 5ös
+volte5os = False
+for i in szamok:
+    for szam in szamok:
+        if szam == 5:
+            volte5os = True
+            break
 
+print(f"Volt 5-ös, és a {i}. helyen.")
 
 
 #5. Hány darab kilences volt?
