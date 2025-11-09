@@ -37,10 +37,29 @@ for szam in szamok:
     if szam == 9:
         db9 += 1
 
-print(f"{db9}db kilenc szám van")
+print(f"{db9} db kilenc szám van")
 
 #6. Mennyi a legnagyobb beírt szám
+legnagyobb_beirt_szam = szamok[0]
+for i in range(len(szamok)):
+    for szam in range(len(szamok)):
+        if legnagyobb_beirt_szam < szamok[i]:
+            legnagyobb_beirt_szam = szamok[i]
+        
+print(f"A legnagyobb beírt szám: {legnagyobb_beirt_szam}")
 
 #7. Hanyadik indexen van a legkisebb elem?
+minindex = 0
+
+for i in range(len(szamok)):
+    if szamok[i] < szamok[minindex]:
+        minindex = szamok[i]
+    
+        
+print(f"A legkisebb elem {szamok[minindex]} és a {minindex}. elem")
 
 #8. Páros számok kiírása paros.txt-be
+with open("paros.txt", "w", encoding="UTF-8") as fout:
+    for szam in szamok:
+        if szam % 2 == 0:
+            print(szam, file=fout)  
