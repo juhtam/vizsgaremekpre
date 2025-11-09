@@ -32,6 +32,12 @@ print(f"Volt 5-ös, és a {i}. helyen.")
 
 
 #5. Hány darab kilences volt?
+db9 = 0
+for szam in szamok:
+    if szam == 9:
+        db9 += 1
+
+print(f"{db9}db kilenc szám van")
 
 #6. Mennyi a legnagyobb beírt szám
 
