@@ -1,6 +1,10 @@
 #1. Adatok beolvasása listába
+szamok = []
+with open("data.txt", "r", encoding="UTF-8") as fin:
+    for sor in fin:
+        szamok.append(int(sor))     
 
-
+print(szamok)
 #2. Adatok átlaga
 
 
